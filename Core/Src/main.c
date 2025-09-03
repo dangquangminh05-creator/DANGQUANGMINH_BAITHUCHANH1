@@ -107,7 +107,22 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
+/* BAI 2 NUT BAM PD11 */
+	     if (HAL_GPIO_ReadPin(BUTTON_GPIO_Port, BUTTON_Pin) == GPIO_PIN_RESET)
+		      {
+		        // Nút được nhấn (do Pull-up, nhấn = 0)
+		        HAL_GPIO_WritePin(LED0_GPIO_Port, LED0_Pin, GPIO_PIN_RESET); // Bật LED
+		      }
+		 else
+		      {
+		        // Nút thả
+		        HAL_GPIO_WritePin(LED0_GPIO_Port, LED0_Pin, GPIO_PIN_SET); // Tắt LED
+		      };
 
+	   /* BAI 1 NHAY LED PC6 */
+//	     HAL_GPIO_TogglePin(LED1_GPIO_Port, LED1_Pin);
+//	     	  HAL_Delay(500);
+	  
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */
@@ -263,3 +278,4 @@ void assert_failed(uint8_t *file, uint32_t line)
   /* USER CODE END 6 */
 }
 #endif /* USE_FULL_ASSERT */
+

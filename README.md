@@ -1,6 +1,6 @@
 # Tên dự án / Bài tập
 
-Mô tả ngắn gọn về mục tiêu của bài tập này (ví dụ: Lập trình điều khiển GPIO để đọc nút nhấn và nháy LED).
+Mô tả ngắn gọn về mục tiêu của bài tập này (ví dụ: bài 1:Nháy chân PC6 0,5s/lần , bài 2: bấm nút TD11 để bật đèn PC13 ).
 
 ---
 
@@ -8,9 +8,9 @@ Mô tả ngắn gọn về mục tiêu của bài tập này (ví dụ: Lập tr
 
 |STT| | Họ và Tên    |
 |---|
-| 1 | | Nguyễn Văn A |
-| 2 | | Trần Thị B   |
-| 3 | | Lê Văn C     |
+| 1 | | Hoàng Gia Nhật |
+| 2 | | Nguyễn Văn Thọ|
+| 3 | | Đặng Quang Minh    |
 
 ---
 
@@ -31,4 +31,6 @@ Mô tả ngắn gọn về mục tiêu của bài tập này (ví dụ: Lập tr
 ---
 ## Video Demo
 
-(Dán link YouTube video demo sản phẩm tại đây)
+
+(https://drive.google.com/file/d/1ggHreaaHhIwCaush7vgW50hGNdxboULz/view?usp=drive_link
+https://drive.google.com/file/d/1gaJnDfU48yxke2sPOkC4lGufrzdm34Lx/view?usp=drive_link)
